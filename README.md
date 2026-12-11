@@ -1,4 +1,4 @@
-# Intel360 by Commandrine
+# Intel360
 
 **A Singapore-focused cyber threat intelligence observatory.**
 
