@@ -280,15 +280,6 @@ Intel360 is intended for legitimate cybersecurity research, defensive intelligen
 
 Established the baseline for intelligence collection, historical analysis, source monitoring and change tracking.
 
-## Roadmap
-
-- Additional intelligence source integrations.
-- Enhanced historical and year-on-year analysis.
-- Intelligence quality assessment.
-- AI-assisted intelligence interpretation.
-- Enhanced database management.
-- Configurable intelligence notifications.
-
 ## About Commandrine
 
 Intel360 is developed under Commandrine, an initiative focused on making cybersecurity knowledge, tools and intelligence more accessible.
