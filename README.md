@@ -4,7 +4,7 @@
 
 Intel360 is a free, locally hosted cyber threat intelligence dashboard focused on Singapore. It consolidates publicly available ransomware and infostealer intelligence into an accessible platform for cybersecurity practitioners, researchers and individuals.
 
-**Current release:** v0.1.3.10 — Release Candidate
+**Current release: v0.1.3.10 — Release Candidate**
 
 ## Features
 
@@ -35,10 +35,10 @@ No account, paid subscription or AI API key is required.
 
 ## Installation
 
-Download the latest installer from this repository and run:
+Download the installer from this repository and run:
 
 ```bash
-bash setup-intel360-v0.1.3.10-sidebar-fix.sh
+bash setup-intel360-v0.1.3.10.sh
 ```
 
 The installer configures the required dependencies and creates the application directory at `~/intel360`.
@@ -92,11 +92,11 @@ Internet access is required to retrieve intelligence from external sources.
 
 ## Upgrading
 
-Stop Intel360 and run the latest installer:
+Download the latest installer, stop Intel360 and run:
 
 ```bash
 ~/intel360/stop.sh
-bash setup-intel360-v0.1.3.10-sidebar-fix.sh
+bash setup-intel360-v0.1.3.10.sh
 ```
 
 Existing intelligence data, backups and deployment preferences are retained. Download an important database backup before upgrading.
